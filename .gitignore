@@ -9,3 +9,4 @@ project/project/
 .env
 .agents/*.local
 .agents/sessions/
+*:Zone.Identifier
